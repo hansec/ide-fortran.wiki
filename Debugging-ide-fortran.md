@@ -15,5 +15,5 @@ A log of all messages sent to and received from the [fortran language server](ht
 
 With `core.debugLSP = True` every message passed between Atom and the [fortran language server](https://github.com/hansec/fortran-language-server) will be logged to the developer console. The console may be viewed by first opening developer tools "View->Developer->Toggle Developer Tools", then clicking on the "Console" tab. You should see a list of request and responses that start with `Fortran (fortls) ...`, along with the JSON content for each request and response that may be expanded to view by clicking on the arrow in each log cell. An example log snippet is shown below.
 
-
+![Screen shot of fortls log](https://raw.githubusercontent.com/hansec/ide-fortran/master/images/fortls_log_ex.png)
     
